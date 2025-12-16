@@ -9,4 +9,4 @@ Second part of the project explores coupons for Restaurants in the $20-$50 range
 
 Targeting these types of users would help increase traffic to these estabilishment and improve users experience.
 
-Jupyter notebook can be found here: https://github.com/ctatlah/ai-prt 
+Jupyter notebook can be found here: https://github.com/ctatlah/ai-prt/blob/main/prompt.ipynb
